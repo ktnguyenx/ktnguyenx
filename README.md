@@ -27,6 +27,7 @@ I enjoy building tools and experiences that are both technically thoughtful and 
 
 - doing summer research on algorithmic art and interface design
 - building small C# projects to explore game development (Unity)
+- finishing up my CS study abroad term in Budapest
 
 ### Tech Stack
 
